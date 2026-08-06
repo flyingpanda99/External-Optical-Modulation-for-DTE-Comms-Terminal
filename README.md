@@ -4,7 +4,7 @@ Master's thesis, MSc Satellite Technology, University of Würzburg, completed in
 
 **Supervisors:** Prof. Dr. Sergio Montenegro, Prof. Dr. Guido Dietl (University of Würzburg); Tilemachos Papatheodorou (Odysseus Space)
 
-> **Note on confidentiality:** This thesis was completed in partnership with Odysseus Space and is not cleared for full public release. Only the abstract-level summary and general findings below are safe to share. The full thesis document, detailed circuit designs, simulation/prototype code, and TID test data are **not** included here and should not be uploaded, pending explicit confirmation from Odysseus Space and the university on what (if anything) beyond this summary can be published.
+> **Note on confidentiality:** This thesis was completed in partnership with Odysseus Space and the full document is not cleared for public release. The written thesis itself is not published here. Select circuit designs, Simulink models, and test scripts that don't disclose proprietary product details have been included below.
 
 ## Overview
 
@@ -34,4 +34,8 @@ Prototyping on the STM32F302 revealed a hardware limitation: the board's onboard
 
 ## Files
 
-- No files uploaded. This repository is documentation-only, presenting the abstract-level summary above. The full thesis, circuit designs, Simulink model, and test scripts are withheld pending confirmation of what Odysseus Space and the university clear for public release. If a redacted or approved excerpt becomes available, add it under `thesis/` with a clear note on what was included/excluded and by whose approval.
+- `circuits/`: selected circuit designs from the bias controller and RF amplifier work
+- `simulink/`: MATLAB Simulink model for the bias control loop
+- `scripts/`: test scripts used for RF amplifier lab testing, TID testing, and microcontroller ADC simulation
+
+The full written thesis is not included. Only the items above and the summary in this README are published; anything referencing proprietary product specifics from Odysseus Space has been left out.
